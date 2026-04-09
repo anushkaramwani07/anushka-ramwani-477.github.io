@@ -33,6 +33,7 @@ async function getData(url, options) {
     }
 }
 
+//Takes the data and display it in the HTML
 function updateWeather(weatherObject) {
     console.log(weatherObject);
     document.querySelector("#currentTemp span").innerHTML = weatherObject.current.temp_f;
@@ -44,6 +45,8 @@ function updateWeather(weatherObject) {
     let winddirection = weatherObject.current.wind_dir;
     document.querySelector("#currentWind").innerHTML = windspeed + "mph" + winddirection;
 
+
+    //future days and update those too!
     let futureDays = document.querySelectorAll(".futureDay");
     for (i = 0; i < futureDays.length; i++) {
 
